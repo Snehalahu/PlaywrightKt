@@ -1,0 +1,30 @@
+{
+  "name": "playwrightkt",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "test": "playwright test",
+  "test:headed": "playwright test --headed",
+  "test:ui": "playwright test --ui",
+  "test:debug": "playwright test --debug",
+  "test:chromium": "playwright test --project=chromium",
+  "test:list": "playwright test --list",
+  "test:report": "playwright show-report",
+  "typecheck": "tsc --noEmit",
+  "ci": "npm run typecheck && npm test"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "dotenv": "^18.0.10"
+  }
+}
